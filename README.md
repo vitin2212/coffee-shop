@@ -28,3 +28,13 @@ Visit my portfolio: https://vitin2212.github.io/
 Victor
 
 GitHub: https://github.com/vitin2212
+
+---
+
+## 📚 What I Learned
+
+- Creating a website for a coffee shop business.
+- Designing product presentation sections.
+- Working with responsive layouts.
+- Improving visual consistency with CSS3.
+- Using JavaScript to add interactivity.
