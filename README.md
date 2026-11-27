@@ -1,5 +1,9 @@
 # ☕ Coffee Shop
 
+## 📸 Preview
+
+![Coffee Shop Preview](image.png)
+
 A modern coffee shop website designed to showcase products and create a pleasant digital experience for visitors.
 
 ## ✨ Features
